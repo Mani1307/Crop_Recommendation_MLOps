@@ -1,6 +1,10 @@
-__pycache__/
+.git
+.github
+__pycache__
 *.pyc
-.venv/
-venv/
-mlruns/
+mlruns
 mlflow.db
+data
+notebbok
+notebooks
+src

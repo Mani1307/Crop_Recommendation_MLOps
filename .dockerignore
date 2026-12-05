@@ -1,0 +1,10 @@
+.git
+.github
+__pycache__
+*.pyc
+mlruns
+mlflow.db
+data
+notebbok
+notebooks
+src
